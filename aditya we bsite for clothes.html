@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fashion2xHub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Fashion2xHub</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#location">Location</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h2>Welcome to Fashion2xHub</h2>
+    <p>Trendy outfits for every style</p>
+    <button onclick="shopNow()">Shop Now</button>
+  </section>
+
+  <section id="products" class="products">
+    <h2>Featured Products</h2>
+    <div class="product-list">
+      <div class="product-card">
+        <img src="C:\Users\admin\Downloads\image for video.png" alt="Men Shirt"/>
+        <h3>Classic Men Shirt</h3>
+        <p>₹899</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://via.placeholder.com/200x250?text=Women+Dress" alt="Women Dress"/>
+        <h3>Elegant Women Dress</h3>
+        <p>₹1499</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://via.placeholder.com/200x250?text=Kids+T-Shirt" alt="Kids T-Shirt"/>
+        <h3>Cool Kids T-Shirt</h3>
+        <p>₹499</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://via.placeholder.com/200x250?text=Denim+Jeans" alt="Denim Jeans"/>
+        <h3>Denim Jeans</h3>
+        <p>₹1099</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="location" class="location">
+    <h2>Our Store Location</h2>
+    <p>📍 Fashion2xHub, 3rd Floor, City Mall, MG Road, New Delhi - 110001</p>
+    <iframe src="https://www.google.com/maps?q=City+Mall+MG+Road+New+Delhi&output=embed" width="90%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Fashion2xHub. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
